@@ -1,5 +1,3 @@
-# Instructions
-
 Welcome to the python-module-skeleton instructions!
 
 ## Context
