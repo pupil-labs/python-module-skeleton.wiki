@@ -19,6 +19,9 @@ git pull https://github.com/pupil-labs/python-module-skeleton.git
 ## First things to edit
 1. Open `setup.cfg` and edit the package's meta data accordingly
 2. Rename the `src/pupil_labs/project_name` folder accordingly. Keep it in the `pupil_labs` folder to let your module be part of the Pupil Labs namespace (`import pupil_labs.project_name`)
+3. Rename `project_name` accordingly in the following files:
+    - `pyproject.toml` (see `tool.setuptools_scm.write_to`)
+    - `tests/test_api.py` (see `import` statement) 
 
 ## Make your package available to others
 To make your package available to others, create a new, empty Github or Gitlab repository, copy its URL, and add it as a git remote. Then push the main branch.
