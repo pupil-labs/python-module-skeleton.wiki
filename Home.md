@@ -22,6 +22,7 @@ git pull https://github.com/pupil-labs/python-module-skeleton.git
 3. Rename `project_name` accordingly in the following files:
     - `pyproject.toml` (see `tool.setuptools_scm.write_to`)
     - `tests/test_api.py` (see `import` statement) 
+4. Rename `skeleton` in `docs/index.rst` to the appropriate module name
 
 ## Make your package available to others
 To make your package available to others, create a new, empty Github or Gitlab repository, copy its URL, and add it as a git remote. Then push the main branch.
