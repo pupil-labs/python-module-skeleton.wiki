@@ -1,0 +1,44 @@
+The Python Module Skeleton is set up to use the following three technologies for its documentation:
+
+#. `reStructuredText`_ (short `rst`) - plaintext markup language; files can be found in the ``docs/`` folder
+#. `Sphinx`_ - generates HTML from `rst`; configuration file is located at ``docs/conf.py``
+#. `Read the Docs`_ (short `RTD`) - automating building, versioning, and hosting of the documentation;
+   configuration file is located at ``.readthedocs.yml``
+
+.. _reStructuredText: https://www.sphinx-doc.org/en/master/usage/restructuredtext/basics.html
+.. _Sphinx: https://www.sphinx-doc.org/en/master/index.html
+.. _Read the Docs: https://readthedocs.org/
+
+Read the Docs can be configured to automatically
+
+#. Pull changes from Github
+#. Install this Python module
+#. Build the documentation using `Sphinx`_
+#. Publish the HTML files at ``your-project-url.readthedocs.io``
+
+Setting up a New RTD Project
+############################
+
+#. Go to https://readthedocs.org/dashboard/import/
+#. Select the repository and follow the setup instructions
+
+Versions
+--------
+
+RTD provides the possibility to host different versions (equivalent to commits) of your documentation. By default, there are two versions:
+
+- ``latest`` - latest commit on the ``main`` branch
+- ``stable`` - latest tag corresponding to a `final release`_
+
+.. _final release: https://www.python.org/dev/peps/pep-0440/#final-releases
+
+Additional Versions
+^^^^^^^^^^^^^^^^^^^
+
+To set up new versions, e.g. for a staging branch, go to ``https://readthedocs.org/projects/<project>/versions/``
+and select the tag or branch listed under **Activate a version**. In the next step, tick the corresponding check boxes:
+
+- ``Active`` - Causes this tag/branch to be built as a new version
+- ``Hidden`` - If not selected the version won't be listed in the version selector, accessible at the bottom of every RTD website
+
+The version is accessible via ``https://<project-name>.readthedocs.io/en/<version>/``
