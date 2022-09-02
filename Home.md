@@ -25,9 +25,9 @@ git pull https://github.com/pupil-labs/python-module-skeleton.git
 1. Rename `skeleton` in `docs/index.rst` to the appropriate module name
 
 ## Make your package available to others
-To make your package available to others, create a new, empty Github or Gitlab repository, copy its URL, and add it as a git remote. Then push the main branch.
+To make your package available to others, create a new, empty Github or Gitlab repository, copy its URL, and add it as a git remote. Then push the main branch. (Note: The command below assumes that your current branch is called `main` and that you have committed the changes from above.)
 ```sh
-git add origin <copied url>
+git remote add origin <copied url>
 git push origin main
 ```
 
